@@ -174,7 +174,3 @@ arr = nullptr;
 MIT License — see [`LICENSE`](LICENSE) for details.
 
 ---
-
-<div align="center">
-  Made with ❤️ by <a href="https://github.com/divgunjan">divgunjan</a>
-</div>
