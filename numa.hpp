@@ -526,7 +526,7 @@ NumaArray *sin(NumaArray *n1){
     return res;
 }
 
-// Applies the cosine function to each element in the NeuArray
+// Applies the cosine function to each element in the NumaArray
 NumaArray* cos(NumaArray* n1) {
     NumaArray* res = createNumaArray(n1->shape, n1->dim);
     for (int i = 0; i < n1->size; i++) {
@@ -535,7 +535,7 @@ NumaArray* cos(NumaArray* n1) {
     return res;
 }
 
-// Applies the tangent function to each element in the NeuArray
+// Applies the tangent function to each element in the NumaArray
 NumaArray* tan(NumaArray* n1) {
     NumaArray* res = createNumaArray(n1->shape, n1->dim);
     for (int i = 0; i < n1->size; i++) {
